@@ -1,0 +1,57 @@
+:root {
+  /* Color tokens */
+  --color-bg: #07070a;
+  --color-bg-soft: #0d0d13;
+  --color-ember: #ff7a33;
+  --color-ember-soft: #ffb46b;
+  --color-monitor-blue: #4d7cff;
+  --color-monitor-blue-soft: #7fb4ff;
+  --color-paper: #f5f0e6;
+  --color-mist: #a5a1b0;
+  --color-line: rgba(245, 240, 230, 0.14);
+
+  /* Type tokens */
+  --font-display: "Fraunces", serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Motion */
+  --ease-cinematic: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-paper);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

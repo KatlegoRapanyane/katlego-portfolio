@@ -1,0 +1,129 @@
+.work {
+  position: relative;
+  z-index: 10;
+  background: var(--color-bg-soft);
+  border-top: 1px solid var(--color-line);
+  padding: clamp(64px, 12vh, 140px) clamp(24px, 5vw, 72px);
+}
+
+.inner {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-ember-soft);
+  margin-bottom: 14px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(28px, 4vw, 46px);
+  line-height: 1.15;
+  color: var(--color-paper);
+  max-width: 18ch;
+  margin-bottom: clamp(36px, 6vh, 64px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px 26px;
+  border-radius: 18px;
+  border: 1px solid var(--color-line);
+  background: linear-gradient(
+    165deg,
+    rgba(245, 240, 230, 0.045) 0%,
+    rgba(245, 240, 230, 0.015) 100%
+  );
+  transition: transform 0.4s var(--ease-cinematic),
+    border-color 0.4s var(--ease-cinematic),
+    box-shadow 0.4s var(--ease-cinematic);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 180, 107, 0.35);
+  box-shadow: 0 24px 60px -30px rgba(255, 122, 51, 0.35);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-mist);
+}
+
+.cardYear {
+  color: var(--color-ember-soft);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 22px;
+  color: var(--color-paper);
+}
+
+.cardDescription {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--color-mist);
+  flex-grow: 1;
+}
+
+.stackList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.stackChip {
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+  color: var(--color-mist);
+}
+
+.cardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-ember-soft);
+  text-decoration: none;
+  width: fit-content;
+  transition: gap 0.25s var(--ease-cinematic), color 0.25s ease;
+}
+
+.cardLink:hover {
+  gap: 11px;
+  color: var(--color-paper);
+}
